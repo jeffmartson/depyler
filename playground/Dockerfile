@@ -42,7 +42,7 @@ RUN deno cache --lock=deno.lock src/main.tsx
 RUN deno task build
 
 # Production stage
-FROM nginx:alpine
+FROM nginx:1.29.4-alpine3.23
 
 # Install curl for healthchecks
 RUN apk add --no-cache curl
